@@ -92,8 +92,8 @@
   "internet": 700
  },
  "avanceProvision": 2374.76,
- "avoirInternet": 432.8,
- "avoirInternetDate": "16/11",
+ "avoirInternet": 369.2,
+ "avoirInternetDate": "07/12",
  "interetsLivret": 0,
  "fraisBureau": [
   {
@@ -212,7 +212,7 @@
   },
   {
    "poste": "Internet (abonnement, depuis juillet)",
-   "montant": 318
+   "montant": 318.15
   }
  ],
  "notes": "Appel exceptionnel non réglé : aucun"
